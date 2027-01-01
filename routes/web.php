@@ -7,6 +7,7 @@ use App\Http\Controllers\CategoryController;
 use App\Http\Controllers\CheckoutCancelController;
 use App\Http\Controllers\CheckoutController;
 use App\Http\Controllers\CheckoutSuccessController;
+use App\Http\Controllers\ContactController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\ProductController;
 use App\Http\Controllers\StripeWebhookController;
@@ -30,6 +31,9 @@ Route::get('/cart', [CartController::class, 'index'])->name('cart.index');
 Route::post('/cart/items/{product:slug}', [CartController::class, 'store'])->name('cart.store');
 Route::patch('/cart/items/{id}', [CartController::class, 'update'])->name('cart.update');
 Route::delete('/cart/items/{id}', [CartController::class, 'destroy'])->name('cart.destroy');
+
+Route::get('/contact', [ContactController::class, 'index'])->name('contact.index');
+Route::post('/contact', [ContactController::class, 'store'])->name('contact.store');
 
 Route::get('/checkout', [CheckoutController::class, 'index'])->name('checkout.index');
 Route::post('/checkout', [CheckoutController::class, 'store'])->name('checkout.store');
