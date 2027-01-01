@@ -1,33 +1,33 @@
 export const navigationItems = [
-    { label: 'Home', href: route('home') },
-    { label: 'Products', href: '/products' },
-    { label: 'Contact', href: '/contact' },
+    { label: "Home", href: route("home", undefined, false) },
+    { label: "Products", href: route("products.index", undefined, false) },
+    { label: "Contact", href: route("contact.index", undefined, false) },
 ];
 
 export const footerLinkGroups = [
     {
-        title: 'Customer Service',
+        title: "Customer Service",
         links: [
-            { label: 'Contact Us', href: '/contact' },
-            { label: 'Shipping & Delivery', href: '/shipping' },
-            { label: 'Returns', href: '/returns' },
-            { label: 'Track Order', href: '/orders/track' },
+            { label: "Contact Us", href: route("contact.index") },
+            { label: "Shipping & Delivery", href: "#" },
+            { label: "Returns", href: "#" },
+            { label: "Track Order", href: "#" },
         ],
     },
     {
-        title: 'Information',
+        title: "Information",
         links: [
-            { label: 'About Us', href: '/about' },
-            { label: 'Privacy Policy', href: '/privacy' },
-            { label: 'Terms of Service', href: '/terms' },
-            { label: 'FAQ', href: '/faq' },
+            { label: "About Us", href: "#" },
+            { label: "Privacy Policy", href: "#" },
+            { label: "Terms of Service", href: "#" },
+            { label: "FAQ", href: "#" },
         ],
     },
 ];
 
 export const socialLinks = [
-    { label: 'Instagram', href: 'https://instagram.com' },
-    { label: 'Facebook', href: 'https://facebook.com' },
-    { label: 'X', href: 'https://x.com' },
-    { label: 'YouTube', href: 'https://youtube.com' },
+    { label: "Instagram", href: "https://instagram.com" },
+    { label: "Facebook", href: "https://facebook.com" },
+    { label: "X", href: "https://x.com" },
+    { label: "YouTube", href: "https://youtube.com" },
 ];
